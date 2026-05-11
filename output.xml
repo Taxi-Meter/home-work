@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.14.4 on win32)" generated="2026-05-11T21:22:07.318159" rpa="false" schemaversion="5">
+<suite id="s1" name="Homework" source="D:\Automate Robotframework\MyHomework\homework.robot">
+<kw name="openWeb" type="SETUP">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-11T21:22:07.549428" level="INFO">Opening browser 'chrome' to base url 'https://codenboxautomationlab.com/practice/'.</msg>
+<arg>url=https://codenboxautomationlab.com/practice/</arg>
+<arg>browser=chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-11T21:22:07.549133" elapsed="10.383478"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-11T21:22:17.932900" elapsed="0.023578"/>
+</kw>
+<kw name="Set Selenium Speed" owner="SeleniumLibrary">
+<arg>1s</arg>
+<doc>Sets the delay that is waited after each Selenium command.</doc>
+<status status="PASS" start="2026-05-11T21:22:17.956725" elapsed="0.000344"/>
+</kw>
+<status status="PASS" start="2026-05-11T21:22:07.548544" elapsed="10.408650"/>
+</kw>
+<test id="s1-t1" name="TC001" line="17">
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-11T21:22:17.958473" level="INFO">Clicking element '//*[@value="radio2"]'.</msg>
+<arg>locator=//*[@value="radio2"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-11T21:22:17.958019" elapsed="2.123452"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-11T21:22:20.083444" level="INFO">Clicking element '//*[@id="autocomplete"]'.</msg>
+<arg>locator=//*[@id="autocomplete"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-11T21:22:20.082669" elapsed="2.156679"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-11T21:22:22.240121" level="INFO">Typing text 'Thai' into text field '//*[@id="autocomplete"]'.</msg>
+<arg>locator=//*[@id="autocomplete"]</arg>
+<arg>text=Thai</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-11T21:22:22.239797" elapsed="3.078293"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>locator=//*[@class="ui-menu-item-wrapper" and text()="Thailand"]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-05-11T21:22:25.318664" elapsed="2.059064"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-11T21:22:27.379496" level="INFO">Clicking element '//*[@class="ui-menu-item-wrapper" and text()="Thailand"]'.</msg>
+<arg>locator=//*[@class="ui-menu-item-wrapper" and text()="Thailand"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-11T21:22:27.378777" elapsed="2.159386"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-11T21:22:29.540049" level="INFO">Clicking element '//*[@id="dropdown-class-example"]'.</msg>
+<arg>locator=//*[@id="dropdown-class-example"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-11T21:22:29.539285" elapsed="2.163979"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-11T21:22:31.704480" level="INFO">Clicking element '//*[@id="dropdown-class-example"]/option[4]'.</msg>
+<arg>locator=//*[@id="dropdown-class-example"]/option[4]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-11T21:22:31.703986" elapsed="2.071560"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-11T21:22:33.777423" level="INFO">Clicking element '//*[@name="checkBoxOption1"]'.</msg>
+<arg>locator=//*[@name="checkBoxOption1"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-11T21:22:33.776675" elapsed="2.191403"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-05-11T21:22:35.970028" level="INFO">Clicking element '//*[@name="checkBoxOption3"]'.</msg>
+<arg>locator=//*[@name="checkBoxOption3"]</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-11T21:22:35.969271" elapsed="2.179077"/>
+</kw>
+<kw name="Scroll Element Into View" owner="SeleniumLibrary">
+<arg>locator=//*[text()="Calendar Example"]</arg>
+<doc>Scrolls the element identified by ``locator`` into view.</doc>
+<status status="PASS" start="2026-05-11T21:22:38.148805" elapsed="2.309440"/>
+</kw>
+<kw name="Mouse Over" owner="SeleniumLibrary">
+<msg time="2026-05-11T21:22:40.460113" level="INFO">Simulating Mouse Over on element '//*[@id="mousehover"]'.</msg>
+<arg>locator=//*[@id="mousehover"]</arg>
+<doc>Simulates hovering the mouse over the element ``locator``.</doc>
+<status status="PASS" start="2026-05-11T21:22:40.459367" elapsed="2.324141"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-11T21:22:47.787560" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-11T21:22:42.784848" elapsed="5.003029"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n---Thankyou---</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-11T21:22:47.788960" elapsed="0.001592"/>
+</kw>
+<doc>Homework Automatetest Script</doc>
+<tag>tc001</tag>
+<status status="PASS" start="2026-05-11T21:22:17.957302" elapsed="29.834435"/>
+</test>
+<status status="PASS" start="2026-05-11T21:22:07.320073" elapsed="40.474668"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">tc001</stat>
+</tag>
+<suite>
+<stat name="Homework" id="s1" pass="1" fail="0" skip="0">Homework</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
